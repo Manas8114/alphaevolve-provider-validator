@@ -606,12 +606,6 @@ See `CONTRIBUTING.md` for guidelines.
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
-
----
-
 ## 🙏 Acknowledgments
 
 - **Ollama** for local LLM infrastructure
@@ -620,15 +614,6 @@ This project is licensed under the **MIT License** — see [LICENSE](LICENSE) fo
 - **OpenStreetMap** for free geocoding
 - **libphonenumber** for phone validation
 - **Healthcare Community** for feedback and testing
-
----
-
-## 📞 Support & Contact
-
-- **Documentation:** See `README_ALPHA_EVOLVE_V2.md`
-- **Issues:** [GitHub Issues](https://github.com/your-org/alpha-evolve-v2/issues)
-- **Email:** support@alphaevolve.dev
-- **Discord:** [Alpha Evolve Community](https://discord.gg/alphaevolve)
 
 ---
 
